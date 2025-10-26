@@ -1,0 +1,20 @@
+update-status-every-10-seconds:
+  task: update_status_task
+  schedule: 10.0  # Execute every 10 seconds
+
+# Example of more complex scheduling (commented out)
+# daily-cleanup:
+#   task: cleanup_task
+#   schedule:
+#     crontab:
+#       hour: 2
+#       minute: 0
+#       day_of_week: '*'
+#
+# weekly-report:
+#   task: weekly_report_task
+#   schedule:
+#     crontab:
+#       hour: 9
+#       minute: 0
+#       day_of_week: 1  # Monday
